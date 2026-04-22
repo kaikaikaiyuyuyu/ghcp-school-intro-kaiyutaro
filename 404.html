@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 | ページが見つかりません</title>
+    <style>
+      :root {
+        --bg: #f6f2e8;
+        --ink: #1f3a2e;
+        --accent: #8a6a2e;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(circle at 10% 10%, #efe9d9 0%, var(--bg) 45%, #e6dfcd 100%);
+        color: var(--ink);
+        font-family: "Noto Sans JP", "Hiragino Sans", sans-serif;
+        padding: 1.5rem;
+      }
+
+      main {
+        width: min(680px, 100%);
+        border: 1px solid rgba(31, 58, 46, 0.25);
+        border-radius: 18px;
+        padding: clamp(1.25rem, 4vw, 2.5rem);
+        background: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(4px);
+      }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2rem, 6vw, 3rem);
+      }
+
+      p {
+        margin: 0 0 1rem;
+        line-height: 1.8;
+      }
+
+      a {
+        display: inline-block;
+        margin-top: 0.5rem;
+        color: #fff;
+        text-decoration: none;
+        background: var(--accent);
+        padding: 0.7rem 1.1rem;
+        border-radius: 999px;
+      }
+
+      a:focus-visible {
+        outline: 3px solid #1f3a2e;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>404</h1>
+      <p>お探しのページは見つかりませんでした。</p>
+      <p>トップページに戻って、神山まるごと高専の紹介コンテンツをご覧ください。</p>
+      <a href="./index.html">トップページへ戻る</a>
+    </main>
+  </body>
+</html>
